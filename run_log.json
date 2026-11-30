@@ -2,11 +2,6 @@
   "bot": "mindset",
   "runs": [
     {
-      "ts": "2026-11-10T01:41:13",
-      "status": "ok",
-      "video_id": "248hEs-nUKw"
-    },
-    {
       "ts": "2026-11-10T23:36:40",
       "status": "ok",
       "video_id": "0qT0BTUSsLA"
@@ -100,6 +95,11 @@
       "ts": "2026-11-28T23:49:39",
       "status": "ok",
       "video_id": "lks86Rd5a90"
+    },
+    {
+      "ts": "2026-11-30T00:34:35",
+      "status": "ok",
+      "video_id": "LVg2v2xysCY"
     }
   ]
 }
